@@ -33,46 +33,46 @@
         "retry_after": "2026-12-05T05:15:46.922552+00:00"
       },
       "https://cinefreak.net/sijjin-8-2025-dual-audio-bengali-dubbed-hindi-camrip-480p-720p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-13T03:52:18.875345+00:00",
-        "retry_after_epoch": 1795146738,
-        "retry_after": "2026-11-20T03:52:18.875345+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-11-28T19:13:59.001086+00:00",
+        "retry_after_epoch": 1796498039,
+        "retry_after": "2026-12-05T19:13:59.001086+00:00"
       },
       "https://cinefreak.net/inttelligent-2018-bengali-dubbed-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-13T03:52:18.875351+00:00",
-        "retry_after_epoch": 1795146738,
-        "retry_after": "2026-11-20T03:52:18.875351+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-11-28T19:13:59.001096+00:00",
+        "retry_after_epoch": 1796498039,
+        "retry_after": "2026-12-05T19:13:59.001096+00:00"
       },
       "https://cinefreak.net/f2-fun-and-frustration-2019-bengali-dubbed-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-13T18:52:35.544653+00:00",
-        "retry_after_epoch": 1795200755,
-        "retry_after": "2026-11-20T18:52:35.544653+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-11-28T19:13:59.001104+00:00",
+        "retry_after_epoch": 1796498039,
+        "retry_after": "2026-12-05T19:13:59.001104+00:00"
       },
       "https://cinefreak.net/amigos-doppel-dot-com-2024-bengali-dubbed-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-13T18:52:35.544662+00:00",
-        "retry_after_epoch": 1794855155,
-        "retry_after": "2026-11-16T18:52:35.544662+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-11-28T19:13:59.001112+00:00",
+        "retry_after_epoch": 1796498039,
+        "retry_after": "2026-12-05T19:13:59.001112+00:00"
       },
       "https://cinefreak.net/a-aa-premi-2016-bengali-dubbed-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-13T18:52:35.544668+00:00",
-        "retry_after_epoch": 1794855155,
-        "retry_after": "2026-11-16T18:52:35.544668+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-11-28T19:13:59.001120+00:00",
+        "retry_after_epoch": 1796498039,
+        "retry_after": "2026-12-05T19:13:59.001120+00:00"
       },
       "https://cinefreak.net/tej-i-love-you-2018-bengali-dubbed-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-13T18:52:35.544672+00:00",
-        "retry_after_epoch": 1794855155,
-        "retry_after": "2026-11-16T18:52:35.544672+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-11-28T19:13:59.001127+00:00",
+        "retry_after_epoch": 1796498039,
+        "retry_after": "2026-12-05T19:13:59.001127+00:00"
       },
       "https://cinefreak.net/johaar-2025-bengali-dubbed-web-dl-480p-720p-1080p-4k-2160p-full-movie-download-watch-online-bongo-gdrive-esub-cinefreak": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-13T18:52:35.544677+00:00",
-        "retry_after_epoch": 1794682355,
-        "retry_after": "2026-11-14T18:52:35.544677+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-28T19:13:59.001135+00:00",
+        "retry_after_epoch": 1796152439,
+        "retry_after": "2026-12-01T19:13:59.001135+00:00"
       },
       "https://cinefreak.net/universal-soldier-regeneration-2009-bengali-org-web-dl-480p-720p-1080p-full-movie-download-watch-online-bongo-gdrive-esub-cinefreak": {
         "failure_count": 1,
@@ -207,16 +207,16 @@
         "retry_after": "2026-11-30T20:25:13.009211+00:00"
       },
       "https://cinefreak.net/sinam-2022-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-27T20:25:13.009141+00:00",
-        "retry_after_epoch": 1795854313,
-        "retry_after": "2026-11-28T08:25:13.009141+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-11-28T19:13:59.000969+00:00",
+        "retry_after_epoch": 1795979639,
+        "retry_after": "2026-11-29T19:13:59.000969+00:00"
       },
       "https://cinefreak.net/shot-boot-three-char-bicchu-ar-max-2026-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-27T20:25:13.009192+00:00",
-        "retry_after_epoch": 1795854313,
-        "retry_after": "2026-11-28T08:25:13.009192+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-11-28T19:13:59.001072+00:00",
+        "retry_after_epoch": 1795979639,
+        "retry_after": "2026-11-29T19:13:59.001072+00:00"
       }
     },
     "Bangla Movies": {
