@@ -1337,6 +1337,66 @@
         "last_failed_at": "2026-11-14T17:25:33.320162+00:00",
         "retry_after_epoch": 1794720333,
         "retry_after": "2026-11-15T05:25:33.320162+00:00"
+      },
+      "https://cinefreak.net/andhaghaaram-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534693+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534693+00:00"
+      },
+      "https://cinefreak.net/nayakan-1987-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534762+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534762+00:00"
+      },
+      "https://cinefreak.net/mr-mrs-office-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534769+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534769+00:00"
+      },
+      "https://cinefreak.net/o-m-operation-mole-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534775+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534775+00:00"
+      },
+      "https://cinefreak.net/darbar-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534779+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534779+00:00"
+      },
+      "https://cinefreak.net/drones-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534786+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534786+00:00"
+      },
+      "https://cinefreak.net/haiku-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534789+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534789+00:00"
+      },
+      "https://cinefreak.net/anbil-avan-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534793+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534793+00:00"
+      },
+      "https://cinefreak.net/guarding-stars-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534796+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534796+00:00"
+      },
+      "https://cinefreak.net/dasavatharam-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-11-29T04:16:38.534800+00:00",
+        "retry_after_epoch": 1795968998,
+        "retry_after": "2026-11-29T16:16:38.534800+00:00"
       }
     },
     "Malayalam Movies": {
