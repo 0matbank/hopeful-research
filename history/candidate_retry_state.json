@@ -1015,10 +1015,10 @@
         "retry_after": "2026-10-16T03:53:27.160584+00:00"
       },
       "https://cinefreak.net/jailer-2-2026-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387120+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387120+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054937+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054937+00:00"
       },
       "https://cinefreak.net/partner-2023-full-movie-download": {
         "failure_count": 1,
@@ -1075,10 +1075,10 @@
         "retry_after": "2026-10-16T13:57:23.789212+00:00"
       },
       "https://cinefreak.net/the-dark-heaven-2026-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-15T03:30:44.387160+00:00",
-        "retry_after_epoch": 1794972644,
-        "retry_after": "2026-11-18T03:30:44.387160+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-11-30T04:50:15.054984+00:00",
+        "retry_after_epoch": 1796619015,
+        "retry_after": "2026-12-07T04:50:15.054984+00:00"
       },
       "https://cinefreak.net/sigma-2026-full-movie-download": {
         "failure_count": 1,
@@ -1231,40 +1231,40 @@
         "retry_after": "2026-12-02T19:39:22.038792+00:00"
       },
       "https://cinefreak.net/lenin-pandiyan-2026-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387075+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387075+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054926+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054926+00:00"
       },
       "https://cinefreak.net/lucky-man-2023-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387131+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387131+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054945+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054945+00:00"
       },
       "https://cinefreak.net/skate-into-love-2020-full-series-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387137+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387137+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054955+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054955+00:00"
       },
       "https://cinefreak.net/mookuthi-amman-2020-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387142+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387142+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054961+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054961+00:00"
       },
       "https://cinefreak.net/viruman-2022-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387148+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387148+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054970+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054970+00:00"
       },
       "https://cinefreak.net/kanthaswamy-2009-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-15T03:30:44.387154+00:00",
-        "retry_after_epoch": 1794799844,
-        "retry_after": "2026-11-16T03:30:44.387154+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-11-30T04:50:15.054978+00:00",
+        "retry_after_epoch": 1796273415,
+        "retry_after": "2026-12-03T04:50:15.054978+00:00"
       },
       "https://cinefreak.net/scene-2026-full-movie-download": {
         "failure_count": 3,
@@ -1387,16 +1387,16 @@
         "retry_after": "2026-11-30T19:39:22.038858+00:00"
       },
       "https://cinefreak.net/guarding-stars-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-29T04:16:38.534796+00:00",
-        "retry_after_epoch": 1795968998,
-        "retry_after": "2026-11-29T16:16:38.534796+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-11-30T04:50:15.054854+00:00",
+        "retry_after_epoch": 1796100615,
+        "retry_after": "2026-12-01T04:50:15.054854+00:00"
       },
       "https://cinefreak.net/dasavatharam-2008-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-29T04:16:38.534800+00:00",
-        "retry_after_epoch": 1795968998,
-        "retry_after": "2026-11-29T16:16:38.534800+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-11-30T04:50:15.054911+00:00",
+        "retry_after_epoch": 1796100615,
+        "retry_after": "2026-12-01T04:50:15.054911+00:00"
       }
     },
     "Malayalam Movies": {
