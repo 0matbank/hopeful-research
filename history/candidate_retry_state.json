@@ -1737,64 +1737,64 @@
         "retry_after": "2026-12-08T00:32:07.757133+00:00"
       },
       "https://cinefreak.net/pulimada-2023-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-16T03:30:22.679783+00:00",
-        "retry_after_epoch": 1795059022,
-        "retry_after": "2026-11-19T03:30:22.679783+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-02T09:38:55.493238+00:00",
+        "retry_after_epoch": 1796809135,
+        "retry_after": "2026-12-09T09:38:55.493238+00:00"
       },
       "https://cinefreak.net/dhoomakethu-2026-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-16T03:30:22.679789+00:00",
-        "retry_after_epoch": 1795059022,
-        "retry_after": "2026-11-19T03:30:22.679789+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-02T09:38:55.493289+00:00",
+        "retry_after_epoch": 1796809135,
+        "retry_after": "2026-12-09T09:38:55.493289+00:00"
       },
       "https://cinefreak.net/bhramam-2021-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-16T03:30:22.679795+00:00",
-        "retry_after_epoch": 1795059022,
-        "retry_after": "2026-11-19T03:30:22.679795+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-02T09:38:55.493304+00:00",
+        "retry_after_epoch": 1796809135,
+        "retry_after": "2026-12-09T09:38:55.493304+00:00"
       },
       "https://cinefreak.net/pada-2022-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-16T03:30:22.679800+00:00",
-        "retry_after_epoch": 1795059022,
-        "retry_after": "2026-11-19T03:30:22.679800+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-02T09:38:55.493314+00:00",
+        "retry_after_epoch": 1796809135,
+        "retry_after": "2026-12-09T09:38:55.493314+00:00"
       },
       "https://cinefreak.net/meow-2021-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T03:30:22.679806+00:00",
-        "retry_after_epoch": 1794886222,
-        "retry_after": "2026-11-17T03:30:22.679806+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-02T09:38:55.493326+00:00",
+        "retry_after_epoch": 1796463535,
+        "retry_after": "2026-12-05T09:38:55.493326+00:00"
       },
       "https://cinefreak.net/bheemante-vazhi-2021-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T03:30:22.679811+00:00",
-        "retry_after_epoch": 1794886222,
-        "retry_after": "2026-11-17T03:30:22.679811+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-02T09:38:55.493336+00:00",
+        "retry_after_epoch": 1796463535,
+        "retry_after": "2026-12-05T09:38:55.493336+00:00"
       },
       "https://cinefreak.net/dheeran-2025-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T03:30:22.679816+00:00",
-        "retry_after_epoch": 1794886222,
-        "retry_after": "2026-11-17T03:30:22.679816+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-02T09:38:55.493345+00:00",
+        "retry_after_epoch": 1796463535,
+        "retry_after": "2026-12-05T09:38:55.493345+00:00"
       },
       "https://cinefreak.net/o-baby-2023-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T21:21:36.769621+00:00",
-        "retry_after_epoch": 1794950496,
-        "retry_after": "2026-11-17T21:21:36.769621+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-02T09:38:55.493421+00:00",
+        "retry_after_epoch": 1796463535,
+        "retry_after": "2026-12-05T09:38:55.493421+00:00"
       },
       "https://cinefreak.net/salute-2022-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T21:21:36.769629+00:00",
-        "retry_after_epoch": 1794950496,
-        "retry_after": "2026-11-17T21:21:36.769629+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-02T09:38:55.493430+00:00",
+        "retry_after_epoch": 1796463535,
+        "retry_after": "2026-12-05T09:38:55.493430+00:00"
       },
       "https://cinefreak.net/pani-2024-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T21:21:36.769636+00:00",
-        "retry_after_epoch": 1794950496,
-        "retry_after": "2026-11-17T21:21:36.769636+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-02T09:38:55.493439+00:00",
+        "retry_after_epoch": 1796463535,
+        "retry_after": "2026-12-05T09:38:55.493439+00:00"
       },
       "https://cinefreak.net/ayyappanum-koshiyum-2020-full-movie-download": {
         "failure_count": 2,
