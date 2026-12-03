@@ -1521,52 +1521,52 @@
         "retry_after": "2026-09-18T03:52:14.061464+00:00"
       },
       "https://cinefreak.net/aasha-2026-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-16T21:21:36.769656+00:00",
-        "retry_after_epoch": 1795123296,
-        "retry_after": "2026-11-19T21:21:36.769656+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-03T14:01:04.561981+00:00",
+        "retry_after_epoch": 1796911264,
+        "retry_after": "2026-12-10T14:01:04.561981+00:00"
       },
       "https://cinefreak.net/khalifa-the-ruler-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428882+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428882+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.561986+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.561986+00:00"
       },
       "https://cinefreak.net/pradhama-drishtya-kuttakkar-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428899+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428899+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.561991+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.561991+00:00"
       },
       "https://cinefreak.net/eyes-2026-full-series-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428909+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428909+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.561995+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.561995+00:00"
       },
       "https://cinefreak.net/monster-2022-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428918+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428918+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.561999+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.561999+00:00"
       },
       "https://cinefreak.net/ustad-hotel-2012-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428930+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428930+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.562002+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.562002+00:00"
       },
       "https://cinefreak.net/memories-2013-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428939+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428939+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.562007+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.562007+00:00"
       },
       "https://cinefreak.net/thudakkam-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-16T15:41:23.428947+00:00",
-        "retry_after_epoch": 1792208483,
-        "retry_after": "2026-10-17T03:41:23.428947+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-03T14:01:04.562011+00:00",
+        "retry_after_epoch": 1796392864,
+        "retry_after": "2026-12-04T14:01:04.562011+00:00"
       },
       "https://cinefreak.net/thug-cr-143-24-2025-malayalam-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
         "failure_count": 1,
@@ -1797,16 +1797,16 @@
         "retry_after": "2026-12-05T09:38:55.493439+00:00"
       },
       "https://cinefreak.net/ayyappanum-koshiyum-2020-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T21:21:36.769642+00:00",
-        "retry_after_epoch": 1794950496,
-        "retry_after": "2026-11-17T21:21:36.769642+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-03T14:01:04.561934+00:00",
+        "retry_after_epoch": 1796565664,
+        "retry_after": "2026-12-06T14:01:04.561934+00:00"
       },
       "https://cinefreak.net/jetlee-2026-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-16T21:21:36.769649+00:00",
-        "retry_after_epoch": 1794950496,
-        "retry_after": "2026-11-17T21:21:36.769649+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-03T14:01:04.561973+00:00",
+        "retry_after_epoch": 1796565664,
+        "retry_after": "2026-12-06T14:01:04.561973+00:00"
       },
       "https://cinefreak.net/bro-daddy-2022-hq-bengali-hindi-dubbed-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
         "failure_count": 1,
