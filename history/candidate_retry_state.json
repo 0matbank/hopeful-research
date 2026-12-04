@@ -2021,46 +2021,46 @@
         "retry_after": "2026-09-19T03:24:47.219910+00:00"
       },
       "https://cinefreak.net/rony-the-ruler-2024-full-movie-download": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-17T05:29:32.971852+00:00",
-        "retry_after_epoch": 1795498172,
-        "retry_after": "2026-11-24T05:29:32.971852+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-04T11:51:41.229789+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229789+00:00"
       },
       "https://cinefreak.net/bad-manners-2023-full-movie-download": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-17T05:29:32.971861+00:00",
-        "retry_after_epoch": 1795498172,
-        "retry_after": "2026-11-24T05:29:32.971861+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-04T11:51:41.229801+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229801+00:00"
       },
       "https://cinefreak.net/udaala-2025-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-17T05:29:32.971801+00:00",
-        "retry_after_epoch": 1795152572,
-        "retry_after": "2026-11-20T05:29:32.971801+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-04T11:51:41.229691+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229691+00:00"
       },
       "https://cinefreak.net/ayyana-mane-2025-full-series-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-17T05:29:32.971812+00:00",
-        "retry_after_epoch": 1795152572,
-        "retry_after": "2026-11-20T05:29:32.971812+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-04T11:51:41.229701+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229701+00:00"
       },
       "https://cinefreak.net/murphy-2024-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-17T05:29:32.971824+00:00",
-        "retry_after_epoch": 1795152572,
-        "retry_after": "2026-11-20T05:29:32.971824+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-04T11:51:41.229711+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229711+00:00"
       },
       "https://cinefreak.net/super-hit-2026-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-17T05:29:32.971834+00:00",
-        "retry_after_epoch": 1795152572,
-        "retry_after": "2026-11-20T05:29:32.971834+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-04T11:51:41.229720+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229720+00:00"
       },
       "https://cinefreak.net/jetlee-2026-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-17T05:29:32.971842+00:00",
-        "retry_after_epoch": 1795152572,
-        "retry_after": "2026-11-20T05:29:32.971842+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-04T11:51:41.229778+00:00",
+        "retry_after_epoch": 1796989901,
+        "retry_after": "2026-12-11T11:51:41.229778+00:00"
       },
       "https://cinefreak.net/mango-pachcha-2026-full-movie-download": {
         "failure_count": 3,
@@ -2069,16 +2069,28 @@
         "retry_after": "2026-11-20T05:29:32.971871+00:00"
       },
       "https://cinefreak.net/premada-oorali-2026-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-17T20:10:10.573165+00:00",
-        "retry_after_epoch": 1795032610,
-        "retry_after": "2026-11-18T20:10:10.573165+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-04T11:51:41.229676+00:00",
+        "retry_after_epoch": 1796644301,
+        "retry_after": "2026-12-07T11:51:41.229676+00:00"
       },
       "https://cinefreak.net/aarata-2024-full-movie-download": {
         "failure_count": 2,
         "last_failed_at": "2026-11-17T20:10:10.573222+00:00",
         "retry_after_epoch": 1795032610,
         "retry_after": "2026-11-18T20:10:10.573222+00:00"
+      },
+      "https://cinefreak.net/cult-2026-full-movie-download-2": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-04T11:51:41.229610+00:00",
+        "retry_after_epoch": 1796428301,
+        "retry_after": "2026-12-04T23:51:41.229610+00:00"
+      },
+      "https://cinefreak.net/avane-srimannarayana-2019-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-04T11:51:41.229661+00:00",
+        "retry_after_epoch": 1796428301,
+        "retry_after": "2026-12-04T23:51:41.229661+00:00"
       }
     },
     "Telugu Movies": {
