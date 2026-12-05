@@ -2651,6 +2651,66 @@
         "last_failed_at": "2026-11-19T19:42:29.597749+00:00",
         "retry_after_epoch": 1795160549,
         "retry_after": "2026-11-20T07:42:29.597749+00:00"
+      },
+      "https://cinefreak.net/month-of-madhu-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478160+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478160+00:00"
+      },
+      "https://cinefreak.net/summer-holidays-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478223+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478223+00:00"
+      },
+      "https://cinefreak.net/oosaravelli-2011-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478232+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478232+00:00"
+      },
+      "https://cinefreak.net/srimanthudu-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478238+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478238+00:00"
+      },
+      "https://cinefreak.net/falling-into-your-smile-2021-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478244+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478244+00:00"
+      },
+      "https://cinefreak.net/melbourne-mates-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478249+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478249+00:00"
+      },
+      "https://cinefreak.net/pataas-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478255+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478255+00:00"
+      },
+      "https://cinefreak.net/garividi-lakshmi-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478260+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478260+00:00"
+      },
+      "https://cinefreak.net/ruler-2019-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478264+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478264+00:00"
+      },
+      "https://cinefreak.net/mayookha-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-05T19:38:46.478269+00:00",
+        "retry_after_epoch": 1796542726,
+        "retry_after": "2026-12-06T07:38:46.478269+00:00"
       }
     },
     "Hindi Dubbed Movies": {
