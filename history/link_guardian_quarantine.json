@@ -45,9 +45,9 @@
         "https://pub-87e02c2f0e8941be964da8513404e392.r2.dev/CINEFREAK.TOP%20-%20Pogaru%20%282020%29%20UNCUT%20WEB-DL%20%5BHindi-Kannada%5D%201080p%20ESub.mkv"
       ],
       "quarantined_at": "2026-08-30T14:36:26.758401+00:00",
-      "last_attempt": "2026-12-05T21:56:16.159837+00:00",
-      "next_retry_at": "2026-12-08T21:56:16.159853+00:00",
-      "attempt_count": 34
+      "last_attempt": "2026-12-09T04:50:46.591951+00:00",
+      "next_retry_at": "2026-12-12T04:50:46.591966+00:00",
+      "attempt_count": 35
     },
     "banglamovies::https://cinefreak.net/bhuto-purbo-2025-full-movie-download": {
       "category": "Bangla Movies",
@@ -24004,5 +24004,5 @@
       "attempt_count": 1
     }
   },
-  "updated_at": "2026-12-08T18:37:26.920335+00:00"
+  "updated_at": "2026-12-09T04:50:46.621004+00:00"
 }
