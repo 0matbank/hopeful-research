@@ -437,10 +437,10 @@
         "retry_after": "2026-10-24T04:03:20.050310+00:00"
       },
       "https://cinefreak.net/desu7-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-10-23T16:03:20.050378+00:00",
-        "retry_after_epoch": 1792814600,
-        "retry_after": "2026-10-24T04:03:20.050378+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-09T08:16:39.590057+00:00",
+        "retry_after_epoch": 1796890599,
+        "retry_after": "2026-12-10T08:16:39.590057+00:00"
       },
       "https://cinefreak.net/ami-je-ke-tomar-2017-full-movie-download": {
         "failure_count": 1,
@@ -671,22 +671,22 @@
         "retry_after": "2026-11-08T05:05:39.761597+00:00"
       },
       "https://cinefreak.net/chhaya-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-21T18:23:12.430592+00:00",
-        "retry_after_epoch": 1795328592,
-        "retry_after": "2026-11-22T06:23:12.430592+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-09T08:16:39.590085+00:00",
+        "retry_after_epoch": 1796890599,
+        "retry_after": "2026-12-10T08:16:39.590085+00:00"
       },
       "https://cinefreak.net/raghu-dakat-2025-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-21T18:23:12.430632+00:00",
-        "retry_after_epoch": 1795328592,
-        "retry_after": "2026-11-22T06:23:12.430632+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-09T08:16:39.590076+00:00",
+        "retry_after_epoch": 1796890599,
+        "retry_after": "2026-12-10T08:16:39.590076+00:00"
       },
       "https://cinefreak.net/shot-boot-three-char-bicchu-ar-max-2026-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 1,
-        "last_failed_at": "2026-11-21T18:23:12.430639+00:00",
-        "retry_after_epoch": 1795328592,
-        "retry_after": "2026-11-22T06:23:12.430639+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-09T08:16:39.590098+00:00",
+        "retry_after_epoch": 1796890599,
+        "retry_after": "2026-12-10T08:16:39.590098+00:00"
       },
       "https://cinefreak.net/grihostho-2025-full-movie-download": {
         "failure_count": 1,
@@ -849,6 +849,42 @@
         "last_failed_at": "2026-11-22T18:46:46.978916+00:00",
         "retry_after_epoch": 1795416406,
         "retry_after": "2026-11-23T06:46:46.978916+00:00"
+      },
+      "https://cinefreak.net/tandob-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-09T08:16:39.589945+00:00",
+        "retry_after_epoch": 1796847399,
+        "retry_after": "2026-12-09T20:16:39.589945+00:00"
+      },
+      "https://cinefreak.net/mukti-2013-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-09T08:16:39.589996+00:00",
+        "retry_after_epoch": 1796847399,
+        "retry_after": "2026-12-09T20:16:39.589996+00:00"
+      },
+      "https://cinefreak.net/sinam-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-09T08:16:39.590011+00:00",
+        "retry_after_epoch": 1796847399,
+        "retry_after": "2026-12-09T20:16:39.590011+00:00"
+      },
+      "https://cinefreak.net/dark-world-2026-bengali-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-09T08:16:39.590020+00:00",
+        "retry_after_epoch": 1796847399,
+        "retry_after": "2026-12-09T20:16:39.590020+00:00"
+      },
+      "https://cinefreak.net/mirza-part-1-joker-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-09T08:16:39.590037+00:00",
+        "retry_after_epoch": 1796847399,
+        "retry_after": "2026-12-09T20:16:39.590037+00:00"
+      },
+      "https://cinefreak.net/judgement-day-1988-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-09T08:16:39.590048+00:00",
+        "retry_after_epoch": 1796847399,
+        "retry_after": "2026-12-09T20:16:39.590048+00:00"
       }
     },
     "Tamil Movies": {
