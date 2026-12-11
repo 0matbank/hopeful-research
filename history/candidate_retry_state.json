@@ -437,10 +437,10 @@
         "retry_after": "2026-10-24T04:03:20.050310+00:00"
       },
       "https://cinefreak.net/desu7-2026-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-09T08:16:39.590057+00:00",
-        "retry_after_epoch": 1796890599,
-        "retry_after": "2026-12-10T08:16:39.590057+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949162+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949162+00:00"
       },
       "https://cinefreak.net/ami-je-ke-tomar-2017-full-movie-download": {
         "failure_count": 1,
@@ -671,16 +671,16 @@
         "retry_after": "2026-11-08T05:05:39.761597+00:00"
       },
       "https://cinefreak.net/chhaya-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-09T08:16:39.590085+00:00",
-        "retry_after_epoch": 1796890599,
-        "retry_after": "2026-12-10T08:16:39.590085+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949246+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949246+00:00"
       },
       "https://cinefreak.net/raghu-dakat-2025-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-09T08:16:39.590076+00:00",
-        "retry_after_epoch": 1796890599,
-        "retry_after": "2026-12-10T08:16:39.590076+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949187+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949187+00:00"
       },
       "https://cinefreak.net/shot-boot-three-char-bicchu-ar-max-2026-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
         "failure_count": 2,
@@ -851,46 +851,46 @@
         "retry_after": "2026-11-23T06:46:46.978916+00:00"
       },
       "https://cinefreak.net/tandob-2026-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-10T01:52:39.268096+00:00",
-        "retry_after_epoch": 1796953959,
-        "retry_after": "2026-12-11T01:52:39.268096+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949173+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949173+00:00"
       },
       "https://cinefreak.net/mukti-2013-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-10T01:52:39.268112+00:00",
-        "retry_after_epoch": 1796953959,
-        "retry_after": "2026-12-11T01:52:39.268112+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949181+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949181+00:00"
       },
       "https://cinefreak.net/sinam-2022-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-10T01:52:39.268122+00:00",
-        "retry_after_epoch": 1796953959,
-        "retry_after": "2026-12-11T01:52:39.268122+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949197+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949197+00:00"
       },
       "https://cinefreak.net/dark-world-2026-bengali-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-10T01:52:39.268132+00:00",
-        "retry_after_epoch": 1796953959,
-        "retry_after": "2026-12-11T01:52:39.268132+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949206+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949206+00:00"
       },
       "https://cinefreak.net/mirza-part-1-joker-2024-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-10T01:52:39.268142+00:00",
-        "retry_after_epoch": 1796953959,
-        "retry_after": "2026-12-11T01:52:39.268142+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949216+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949216+00:00"
       },
       "https://cinefreak.net/judgement-day-1988-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-10T01:52:39.268151+00:00",
-        "retry_after_epoch": 1796953959,
-        "retry_after": "2026-12-11T01:52:39.268151+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-11T04:55:44.949223+00:00",
+        "retry_after_epoch": 1797224144,
+        "retry_after": "2026-12-14T04:55:44.949223+00:00"
       },
       "https://cinefreak.net/selfie-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-10T01:52:39.268040+00:00",
-        "retry_after_epoch": 1796910759,
-        "retry_after": "2026-12-10T13:52:39.268040+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-11T04:55:44.949111+00:00",
+        "retry_after_epoch": 1797051344,
+        "retry_after": "2026-12-12T04:55:44.949111+00:00"
       }
     },
     "Tamil Movies": {
