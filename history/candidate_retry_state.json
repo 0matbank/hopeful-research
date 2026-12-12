@@ -4421,6 +4421,66 @@
         "last_failed_at": "2026-11-24T07:20:45.819111+00:00",
         "retry_after_epoch": 1795548045,
         "retry_after": "2026-11-24T19:20:45.819111+00:00"
+      },
+      "https://cinefreak.net/see-no-evil-2006-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923299+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923299+00:00"
+      },
+      "https://cinefreak.net/southpaw-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923359+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923359+00:00"
+      },
+      "https://cinefreak.net/drummer-boy-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923383+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923383+00:00"
+      },
+      "https://cinefreak.net/tremors-1990-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923397+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923397+00:00"
+      },
+      "https://cinefreak.net/wolfhound-of-the-grey-dog-clan-2006-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923410+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923410+00:00"
+      },
+      "https://cinefreak.net/permafrost-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923423+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923423+00:00"
+      },
+      "https://cinefreak.net/wolfhound-2002-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923434+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923434+00:00"
+      },
+      "https://cinefreak.net/bad-day-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923450+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923450+00:00"
+      },
+      "https://cinefreak.net/proxies-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923460+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923460+00:00"
+      },
+      "https://cinefreak.net/ace-ventura-pet-detective-1994-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-12T04:41:47.923471+00:00",
+        "retry_after_epoch": 1797093707,
+        "retry_after": "2026-12-12T16:41:47.923471+00:00"
       }
     },
     "Hindi Movies": {
