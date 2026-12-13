@@ -4481,6 +4481,66 @@
         "last_failed_at": "2026-12-12T04:41:47.923471+00:00",
         "retry_after_epoch": 1797093707,
         "retry_after": "2026-12-12T16:41:47.923471+00:00"
+      },
+      "https://cinefreak.net/virtuosity-1995-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526330+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526330+00:00"
+      },
+      "https://cinefreak.net/royal-monster-hunter-2019-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526395+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526395+00:00"
+      },
+      "https://cinefreak.net/warning-2021-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526407+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526407+00:00"
+      },
+      "https://cinefreak.net/primer-2004-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526414+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526414+00:00"
+      },
+      "https://cinefreak.net/source-code-2011-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526419+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526419+00:00"
+      },
+      "https://cinefreak.net/how-to-make-a-killing-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526424+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526424+00:00"
+      },
+      "https://cinefreak.net/middle-men-2009-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526429+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526429+00:00"
+      },
+      "https://cinefreak.net/wildwood-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526435+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526435+00:00"
+      },
+      "https://cinefreak.net/rogue-2007-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526439+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526439+00:00"
+      },
+      "https://cinefreak.net/klara-and-the-sun-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-13T03:26:45.526444+00:00",
+        "retry_after_epoch": 1797175605,
+        "retry_after": "2026-12-13T15:26:45.526444+00:00"
       }
     },
     "Hindi Movies": {
