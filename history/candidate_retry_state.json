@@ -4541,6 +4541,66 @@
         "last_failed_at": "2026-12-13T03:26:45.526444+00:00",
         "retry_after_epoch": 1797175605,
         "retry_after": "2026-12-13T15:26:45.526444+00:00"
+      },
+      "https://cinefreak.net/kill-me-again-2025-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875558+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875558+00:00"
+      },
+      "https://cinefreak.net/princess-protection-program-2009-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875616+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875616+00:00"
+      },
+      "https://cinefreak.net/the-babadook-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875630+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875630+00:00"
+      },
+      "https://cinefreak.net/i-know-what-you-did-last-summer-1997-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875645+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875645+00:00"
+      },
+      "https://cinefreak.net/voice-from-the-stone-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875660+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875660+00:00"
+      },
+      "https://cinefreak.net/king-of-comedy-1999-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875679+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875679+00:00"
+      },
+      "https://cinefreak.net/last-christmas-2019-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875688+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875688+00:00"
+      },
+      "https://cinefreak.net/buried-2010-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875696+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875696+00:00"
+      },
+      "https://cinefreak.net/the-edge-1997-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875704+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875704+00:00"
+      },
+      "https://cinefreak.net/rogue-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-15T09:02:16.875711+00:00",
+        "retry_after_epoch": 1797368536,
+        "retry_after": "2026-12-15T21:02:16.875711+00:00"
       }
     },
     "Hindi Movies": {
