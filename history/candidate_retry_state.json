@@ -5305,6 +5305,66 @@
         "last_failed_at": "2026-12-16T05:20:24.644209+00:00",
         "retry_after_epoch": 1797441624,
         "retry_after": "2026-12-16T17:20:24.644209+00:00"
+      },
+      "https://cinefreak.net/dongalunnaru-jagratha-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542911+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542911+00:00"
+      },
+      "https://cinefreak.net/yeshwant-1997-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542958+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542958+00:00"
+      },
+      "https://cinefreak.net/vikram-vedha-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542971+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542971+00:00"
+      },
+      "https://cinefreak.net/max-min-and-meowzaki-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542977+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542977+00:00"
+      },
+      "https://cinefreak.net/jongli-2025-hindi-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542985+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542985+00:00"
+      },
+      "https://cinefreak.net/ki-ka-2016-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542991+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542991+00:00"
+      },
+      "https://cinefreak.net/sahan-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.542999+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.542999+00:00"
+      },
+      "https://cinefreak.net/the-fable-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.543004+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.543004+00:00"
+      },
+      "https://cinefreak.net/ved-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.543011+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.543011+00:00"
+      },
+      "https://cinefreak.net/karnan-2021-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T20:30:46.543018+00:00",
+        "retry_after_epoch": 1797496246,
+        "retry_after": "2026-12-17T08:30:46.543018+00:00"
       }
     }
   }
