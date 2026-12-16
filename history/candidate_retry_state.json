@@ -5245,6 +5245,66 @@
         "last_failed_at": "2026-11-25T20:46:44.865989+00:00",
         "retry_after_epoch": 1795682804,
         "retry_after": "2026-11-26T08:46:44.865989+00:00"
+      },
+      "https://cinefreak.net/bandaa-singh-chaudhary-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644120+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644120+00:00"
+      },
+      "https://cinefreak.net/72-hoorain-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644160+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644160+00:00"
+      },
+      "https://cinefreak.net/ragini-mms-2-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644171+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644171+00:00"
+      },
+      "https://cinefreak.net/ragini-mms-2011-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644177+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644177+00:00"
+      },
+      "https://cinefreak.net/hameshaa-1997-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644183+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644183+00:00"
+      },
+      "https://cinefreak.net/ee-maaya-peremito-2018-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644189+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644189+00:00"
+      },
+      "https://cinefreak.net/bhoot-police-2021-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644194+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644194+00:00"
+      },
+      "https://cinefreak.net/maarrich-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644199+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644199+00:00"
+      },
+      "https://cinefreak.net/pyaade-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644204+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644204+00:00"
+      },
+      "https://cinefreak.net/prahaar-the-untold-story-of-ujjwal-nikam-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-16T05:20:24.644209+00:00",
+        "retry_after_epoch": 1797441624,
+        "retry_after": "2026-12-16T17:20:24.644209+00:00"
       }
     }
   }
