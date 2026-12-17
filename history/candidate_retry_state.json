@@ -5365,6 +5365,66 @@
         "last_failed_at": "2026-12-16T20:30:46.543018+00:00",
         "retry_after_epoch": 1797496246,
         "retry_after": "2026-12-17T08:30:46.543018+00:00"
+      },
+      "https://cinefreak.net/shatak-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.021989+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.021989+00:00"
+      },
+      "https://cinefreak.net/maatrubhumi-may-war-rest-in-peace-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022039+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022039+00:00"
+      },
+      "https://cinefreak.net/eetha-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022048+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022048+00:00"
+      },
+      "https://cinefreak.net/dalimb-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022055+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022055+00:00"
+      },
+      "https://cinefreak.net/uttar-da-puttar-2026-hindi-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022061+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022061+00:00"
+      },
+      "https://cinefreak.net/dahaan-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022066+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022066+00:00"
+      },
+      "https://cinefreak.net/kali-avenging-angel-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022071+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022071+00:00"
+      },
+      "https://cinefreak.net/iqbal-2005-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022076+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022076+00:00"
+      },
+      "https://cinefreak.net/hey-ram-2000-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022080+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022080+00:00"
+      },
+      "https://cinefreak.net/gunmaaster-g9-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T03:44:07.022085+00:00",
+        "retry_after_epoch": 1797522247,
+        "retry_after": "2026-12-17T15:44:07.022085+00:00"
       }
     }
   }
