@@ -3331,6 +3331,66 @@
         "last_failed_at": "2026-11-27T05:38:34.295605+00:00",
         "retry_after_epoch": 1795801114,
         "retry_after": "2026-11-27T17:38:34.295605+00:00"
+      },
+      "https://cinefreak.net/modern-missamma-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338037+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338037+00:00"
+      },
+      "https://cinefreak.net/vettaikaaran-2009-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338086+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338086+00:00"
+      },
+      "https://cinefreak.net/velayudham-2011-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338097+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338097+00:00"
+      },
+      "https://cinefreak.net/ene-repeat-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338107+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338107+00:00"
+      },
+      "https://cinefreak.net/jiivi-2019-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338114+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338114+00:00"
+      },
+      "https://cinefreak.net/sehari-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338120+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338120+00:00"
+      },
+      "https://cinefreak.net/vikram-vedha-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338124+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338124+00:00"
+      },
+      "https://cinefreak.net/bhogi-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338128+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338128+00:00"
+      },
+      "https://cinefreak.net/stalin-2006-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338132+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338132+00:00"
+      },
+      "https://cinefreak.net/paayum-oli-nee-yenakku-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-17T17:25:06.338136+00:00",
+        "retry_after_epoch": 1797571506,
+        "retry_after": "2026-12-18T05:25:06.338136+00:00"
       }
     },
     "Disney Hotstar": {
