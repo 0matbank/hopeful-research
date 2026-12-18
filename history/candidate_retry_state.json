@@ -3451,6 +3451,66 @@
         "last_failed_at": "2026-12-18T02:57:49.897749+00:00",
         "retry_after_epoch": 1797605869,
         "retry_after": "2026-12-18T14:57:49.897749+00:00"
+      },
+      "https://cinefreak.net/krishnamma-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586070+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586070+00:00"
+      },
+      "https://cinefreak.net/yes-2025-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586121+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586121+00:00"
+      },
+      "https://cinefreak.net/parugu-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586138+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586138+00:00"
+      },
+      "https://cinefreak.net/googly-2013-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586151+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586151+00:00"
+      },
+      "https://cinefreak.net/hi-nanna-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586161+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586161+00:00"
+      },
+      "https://cinefreak.net/month-of-madhu-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586172+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586172+00:00"
+      },
+      "https://cinefreak.net/mazhai-pidikatha-manithan-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586183+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586183+00:00"
+      },
+      "https://cinefreak.net/orijinal-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586192+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586192+00:00"
+      },
+      "https://cinefreak.net/mookuthi-amman-2-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586201+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586201+00:00"
+      },
+      "https://cinefreak.net/summer-holidays-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-18T17:00:42.586210+00:00",
+        "retry_after_epoch": 1797656442,
+        "retry_after": "2026-12-19T05:00:42.586210+00:00"
       }
     },
     "Disney Hotstar": {
