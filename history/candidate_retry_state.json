@@ -129,46 +129,46 @@
         "retry_after": "2026-09-15T05:32:03.828537+00:00"
       },
       "https://cinefreak.net/mr-gentlemen-2009-bengali-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009217+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009217+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545813+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545813+00:00"
       },
       "https://cinefreak.net/hridoy-jure-2026-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009290+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009290+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545821+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545821+00:00"
       },
       "https://cinefreak.net/rajkonna-2026-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009296+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009296+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545826+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545826+00:00"
       },
       "https://cinefreak.net/prakton-2026-bengali-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009301+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009301+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545831+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545831+00:00"
       },
       "https://cinefreak.net/suhashini-2026-bengali-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009307+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009307+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545837+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545837+00:00"
       },
       "https://cinefreak.net/varam-2026-full-series-download": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009203+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009203+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545799+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545799+00:00"
       },
       "https://cinefreak.net/rocket-boys-2022-full-series-download": {
-        "failure_count": 4,
-        "last_failed_at": "2026-11-27T20:25:13.009311+00:00",
-        "retry_after_epoch": 1796415913,
-        "retry_after": "2026-12-04T20:25:13.009311+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-19T02:54:46.545842+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545842+00:00"
       },
       "https://cinefreak.net/lost-ladies-2024-full-movie-download": {
         "failure_count": 4,
@@ -201,22 +201,22 @@
         "retry_after": "2026-12-01T05:15:46.922562+00:00"
       },
       "https://cinefreak.net/noropishach-ratsasan-2018-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 3,
-        "last_failed_at": "2026-11-27T20:25:13.009211+00:00",
-        "retry_after_epoch": 1796070313,
-        "retry_after": "2026-11-30T20:25:13.009211+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-19T02:54:46.545807+00:00",
+        "retry_after_epoch": 1798253686,
+        "retry_after": "2026-12-26T02:54:46.545807+00:00"
       },
       "https://cinefreak.net/sinam-2022-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-28T19:13:59.000969+00:00",
-        "retry_after_epoch": 1795979639,
-        "retry_after": "2026-11-29T19:13:59.000969+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-19T02:54:46.545741+00:00",
+        "retry_after_epoch": 1797908086,
+        "retry_after": "2026-12-22T02:54:46.545741+00:00"
       },
       "https://cinefreak.net/shot-boot-three-char-bicchu-ar-max-2026-bengali-dubbed-web-dl-720p-1080p-hevc-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 2,
-        "last_failed_at": "2026-11-28T19:13:59.001072+00:00",
-        "retry_after_epoch": 1795979639,
-        "retry_after": "2026-11-29T19:13:59.001072+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-19T02:54:46.545790+00:00",
+        "retry_after_epoch": 1797908086,
+        "retry_after": "2026-12-22T02:54:46.545790+00:00"
       }
     },
     "Bangla Movies": {
