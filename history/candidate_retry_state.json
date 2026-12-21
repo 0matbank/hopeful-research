@@ -1441,52 +1441,52 @@
         "retry_after": "2026-12-01T04:50:15.054911+00:00"
       },
       "https://cinefreak.net/vettaikaaran-2009-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138633+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138633+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223850+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223850+00:00"
       },
       "https://cinefreak.net/velayudham-2011-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138675+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138675+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223861+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223861+00:00"
       },
       "https://cinefreak.net/jiivi-2019-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138691+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138691+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223871+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223871+00:00"
       },
       "https://cinefreak.net/vikram-vedha-2017-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138699+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138699+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223880+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223880+00:00"
       },
       "https://cinefreak.net/paayum-oli-nee-yenakku-2023-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138706+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138706+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223890+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223890+00:00"
       },
       "https://cinefreak.net/velaiyilla-pattathari-2014-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138717+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138717+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223898+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223898+00:00"
       },
       "https://cinefreak.net/john-doe-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138723+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138723+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223906+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223906+00:00"
       },
       "https://cinefreak.net/once-more-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-20T16:26:31.138730+00:00",
-        "retry_after_epoch": 1797827191,
-        "retry_after": "2026-12-21T04:26:31.138730+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-21T20:31:02.223914+00:00",
+        "retry_after_epoch": 1797971462,
+        "retry_after": "2026-12-22T20:31:02.223914+00:00"
       },
       "https://cinefreak.net/singgaramm-2026-full-movie-download": {
         "failure_count": 1,
@@ -1523,6 +1523,18 @@
         "last_failed_at": "2026-12-21T02:55:21.483392+00:00",
         "retry_after_epoch": 1797864921,
         "retry_after": "2026-12-21T14:55:21.483392+00:00"
+      },
+      "https://cinefreak.net/takkar-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-21T20:31:02.223786+00:00",
+        "retry_after_epoch": 1797928262,
+        "retry_after": "2026-12-22T08:31:02.223786+00:00"
+      },
+      "https://cinefreak.net/sakalakala-vallavan-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-21T20:31:02.223836+00:00",
+        "retry_after_epoch": 1797928262,
+        "retry_after": "2026-12-22T08:31:02.223836+00:00"
       }
     },
     "Malayalam Movies": {
