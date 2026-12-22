@@ -1851,10 +1851,10 @@
         "retry_after": "2026-12-08T00:32:07.757113+00:00"
       },
       "https://cinefreak.net/kappi-squad-2026-full-series-download": {
-        "failure_count": 4,
-        "last_failed_at": "2026-12-01T00:32:07.757071+00:00",
-        "retry_after_epoch": 1796689927,
-        "retry_after": "2026-12-08T00:32:07.757071+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-22T04:39:11.591265+00:00",
+        "retry_after_epoch": 1798519151,
+        "retry_after": "2026-12-29T04:39:11.591265+00:00"
       },
       "https://cinefreak.net/annayum-rasoolum-2013-full-movie-download": {
         "failure_count": 4,
@@ -1993,6 +1993,60 @@
         "last_failed_at": "2026-11-15T18:06:25.455142+00:00",
         "retry_after_epoch": 1794809185,
         "retry_after": "2026-11-16T06:06:25.455142+00:00"
+      },
+      "https://cinefreak.net/aavesham-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591167+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591167+00:00"
+      },
+      "https://cinefreak.net/melcow-pondicherry-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591220+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591220+00:00"
+      },
+      "https://cinefreak.net/kireedam-vilkkappetta-swapnangal-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591228+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591228+00:00"
+      },
+      "https://cinefreak.net/secret-of-kalinga-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591234+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591234+00:00"
+      },
+      "https://cinefreak.net/keshu-ee-veedinte-nadhan-2021-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591239+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591239+00:00"
+      },
+      "https://cinefreak.net/aaram-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591244+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591244+00:00"
+      },
+      "https://cinefreak.net/bouma-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591249+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591249+00:00"
+      },
+      "https://cinefreak.net/pradhama-drishtiya-kuttakkar-2026-hindi-studio-dub-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591256+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591256+00:00"
+      },
+      "https://cinefreak.net/orijinal-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-22T04:39:11.591260+00:00",
+        "retry_after_epoch": 1797957551,
+        "retry_after": "2026-12-22T16:39:11.591260+00:00"
       }
     },
     "Kannada Movies": {
