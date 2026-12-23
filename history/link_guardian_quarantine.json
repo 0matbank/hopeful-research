@@ -267,9 +267,9 @@
         "https://pub-fba9cb0fceb344878e4c6aa9ef1be127.r2.dev/CINEFREAK.TOP%20-%20Expedition%20Amazon%20%282024%29%20WEB-DL%20%5BHindi-English%5D%20JHS%201080p%20ESub%E2%80%8B.mkv"
       ],
       "quarantined_at": "2026-09-11T05:00:16.898796+00:00",
-      "last_attempt": "2026-12-18T23:44:37.305603+00:00",
-      "next_retry_at": "2026-12-21T23:44:37.305621+00:00",
-      "attempt_count": 11
+      "last_attempt": "2026-12-23T02:27:24.074465+00:00",
+      "next_retry_at": "2026-12-26T02:27:24.074483+00:00",
+      "attempt_count": 12
     },
     "disneyhotstar::https://cinefreak.net/explorer-lake-of-fire-2023-full-movie-download": {
       "category": "Disney Hotstar",
@@ -24004,5 +24004,5 @@
       "attempt_count": 1
     }
   },
-  "updated_at": "2026-12-22T21:42:16.136430+00:00"
+  "updated_at": "2026-12-23T02:27:24.111275+00:00"
 }
