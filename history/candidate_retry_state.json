@@ -2057,46 +2057,46 @@
     },
     "Kannada Movies": {
       "https://cinefreak.net/mark-2025-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823800+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823800+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749903+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749903+00:00"
       },
       "https://cinefreak.net/kavacha-2019-hindi-dubbed-hindi-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823805+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823805+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749909+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749909+00:00"
       },
       "https://cinefreak.net/shivaji-surathkal-the-case-of-ranagiri-rahasya-2020-hindi-dubbed-hindi-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823810+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823810+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749920+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749920+00:00"
       },
       "https://cinefreak.net/maatonda-heluve-2025-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823815+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823815+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749926+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749926+00:00"
       },
       "https://cinefreak.net/kothalavadi-2025-hindi-dubbed-hindi-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823819+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823819+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749932+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749932+00:00"
       },
       "https://cinefreak.net/su-from-so-2025-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823823+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823823+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749938+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749938+00:00"
       },
       "https://cinefreak.net/nimitta-matra-2025-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
-        "failure_count": 6,
-        "last_failed_at": "2026-12-04T19:59:47.823827+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823827+00:00"
+        "failure_count": 7,
+        "last_failed_at": "2026-12-24T03:55:01.749944+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749944+00:00"
       },
       "https://cinefreak.net/bheema-2024-hindi-dubbed-hindi-kannada-web-dl-480p-720p-1080p-full-movie-download-watch-online-gdrive-esub-cinefreak": {
         "failure_count": 6,
@@ -2225,10 +2225,10 @@
         "retry_after": "2026-12-30T18:20:44.158358+00:00"
       },
       "https://cinefreak.net/bad-manners-2023-full-movie-download": {
-        "failure_count": 5,
-        "last_failed_at": "2026-12-04T11:51:41.229801+00:00",
-        "retry_after_epoch": 1796989901,
-        "retry_after": "2026-12-11T11:51:41.229801+00:00"
+        "failure_count": 6,
+        "last_failed_at": "2026-12-24T03:55:01.749826+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749826+00:00"
       },
       "https://cinefreak.net/udaala-2025-full-movie-download": {
         "failure_count": 5,
@@ -2261,10 +2261,10 @@
         "retry_after": "2026-12-30T18:20:44.158355+00:00"
       },
       "https://cinefreak.net/mango-pachcha-2026-full-movie-download": {
-        "failure_count": 4,
-        "last_failed_at": "2026-12-04T19:59:47.823751+00:00",
-        "retry_after_epoch": 1797019187,
-        "retry_after": "2026-12-11T19:59:47.823751+00:00"
+        "failure_count": 5,
+        "last_failed_at": "2026-12-24T03:55:01.749883+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749883+00:00"
       },
       "https://cinefreak.net/premada-oorali-2026-full-movie-download": {
         "failure_count": 4,
@@ -2273,10 +2273,10 @@
         "retry_after": "2026-12-30T18:20:44.158331+00:00"
       },
       "https://cinefreak.net/aarata-2024-full-movie-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-12-04T19:59:47.823791+00:00",
-        "retry_after_epoch": 1796673587,
-        "retry_after": "2026-12-07T19:59:47.823791+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-24T03:55:01.749895+00:00",
+        "retry_after_epoch": 1798689301,
+        "retry_after": "2026-12-31T03:55:01.749895+00:00"
       },
       "https://cinefreak.net/cult-2026-full-movie-download-2": {
         "failure_count": 3,
