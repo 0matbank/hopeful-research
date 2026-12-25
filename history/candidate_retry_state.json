@@ -2929,22 +2929,22 @@
         "retry_after": "2026-12-06T16:36:20.485766+00:00"
       },
       "https://cinefreak.net/aakasamlo-oka-tara-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218239+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218239+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-25T18:00:23.762062+00:00",
+        "retry_after_epoch": 1798308023,
+        "retry_after": "2026-12-26T18:00:23.762062+00:00"
       },
       "https://cinefreak.net/baadshah-2013-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218290+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218290+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-25T18:00:23.762071+00:00",
+        "retry_after_epoch": 1798308023,
+        "retry_after": "2026-12-26T18:00:23.762071+00:00"
       },
       "https://cinefreak.net/ekkadiki-pothavu-chinnavada-2016-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218306+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218306+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-25T18:00:23.762076+00:00",
+        "retry_after_epoch": 1798308023,
+        "retry_after": "2026-12-26T18:00:23.762076+00:00"
       },
       "https://cinefreak.net/g-o-a-t-2026-full-movie-download": {
         "failure_count": 1,
@@ -2987,6 +2987,48 @@
         "last_failed_at": "2026-12-25T03:40:52.218379+00:00",
         "retry_after_epoch": 1798213252,
         "retry_after": "2026-12-25T15:40:52.218379+00:00"
+      },
+      "https://cinefreak.net/vrushakarma-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.761968+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.761968+00:00"
+      },
+      "https://cinefreak.net/bhogi-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.762023+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.762023+00:00"
+      },
+      "https://cinefreak.net/the-constable-2025-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.762032+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.762032+00:00"
+      },
+      "https://cinefreak.net/itllu-arjuna-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.762038+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.762038+00:00"
+      },
+      "https://cinefreak.net/dnk-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.762043+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.762043+00:00"
+      },
+      "https://cinefreak.net/krishnamma-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.762050+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.762050+00:00"
+      },
+      "https://cinefreak.net/parugu-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-25T18:00:23.762057+00:00",
+        "retry_after_epoch": 1798264823,
+        "retry_after": "2026-12-26T06:00:23.762057+00:00"
       }
     },
     "Hindi Dubbed Movies": {
