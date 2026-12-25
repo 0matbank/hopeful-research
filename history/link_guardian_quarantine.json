@@ -219,9 +219,9 @@
         "https://pub-fba9cb0fceb344878e4c6aa9ef1be127.r2.dev/CINEFREAK.TOP%20-%20Agent%20Zero%20%282025%29%20BluRay%20%5BHindi-French%5D%201080p%20ESub.mkv"
       ],
       "quarantined_at": "2026-09-11T05:00:16.898293+00:00",
-      "last_attempt": "2026-12-21T23:04:25.644375+00:00",
-      "next_retry_at": "2026-12-24T23:04:25.644391+00:00",
-      "attempt_count": 20
+      "last_attempt": "2026-12-25T06:11:18.657451+00:00",
+      "next_retry_at": "2026-12-28T06:11:18.657470+00:00",
+      "attempt_count": 21
     },
     "disneyhotstar::https://cinefreak.net/chris-hemsworth-a-road-trip-to-remember-2025-full-movie-download": {
       "category": "Disney Hotstar",
@@ -24004,5 +24004,5 @@
       "attempt_count": 1
     }
   },
-  "updated_at": "2026-12-24T23:00:12.464647+00:00"
+  "updated_at": "2026-12-25T06:11:18.697337+00:00"
 }
