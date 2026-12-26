@@ -2743,10 +2743,10 @@
         "retry_after": "2026-12-09T04:36:20.485845+00:00"
       },
       "https://cinefreak.net/pushpaka-vimanam-2026-full-series-download": {
-        "failure_count": 3,
-        "last_failed_at": "2026-12-06T04:36:20.485784+00:00",
-        "retry_after_epoch": 1796790980,
-        "retry_after": "2026-12-09T04:36:20.485784+00:00"
+        "failure_count": 4,
+        "last_failed_at": "2026-12-26T03:38:37.408381+00:00",
+        "retry_after_epoch": 1798861117,
+        "retry_after": "2027-01-02T03:38:37.408381+00:00"
       },
       "https://cinefreak.net/sundaram-master-2024-full-movie-download": {
         "failure_count": 2,
@@ -2857,10 +2857,10 @@
         "retry_after": "2026-11-20T07:42:29.597749+00:00"
       },
       "https://cinefreak.net/month-of-madhu-2023-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-06T19:35:49.402497+00:00",
-        "retry_after_epoch": 1796672149,
-        "retry_after": "2026-12-07T19:35:49.402497+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-26T03:38:37.408419+00:00",
+        "retry_after_epoch": 1798515517,
+        "retry_after": "2026-12-29T03:38:37.408419+00:00"
       },
       "https://cinefreak.net/summer-holidays-2026-full-movie-download": {
         "failure_count": 2,
@@ -2917,10 +2917,10 @@
         "retry_after": "2026-12-06T07:38:46.478269+00:00"
       },
       "https://cinefreak.net/hi-nanna-2023-full-movie-download": {
-        "failure_count": 2,
-        "last_failed_at": "2026-12-06T19:35:49.402444+00:00",
-        "retry_after_epoch": 1796672149,
-        "retry_after": "2026-12-07T19:35:49.402444+00:00"
+        "failure_count": 3,
+        "last_failed_at": "2026-12-26T03:38:37.408410+00:00",
+        "retry_after_epoch": 1798515517,
+        "retry_after": "2026-12-29T03:38:37.408410+00:00"
       },
       "https://cinefreak.net/son-of-2026-full-movie-download": {
         "failure_count": 1,
@@ -2947,46 +2947,46 @@
         "retry_after": "2026-12-26T18:00:23.762076+00:00"
       },
       "https://cinefreak.net/g-o-a-t-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218317+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218317+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408307+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408307+00:00"
       },
       "https://cinefreak.net/janatha-garage-2016-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218326+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218326+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408357+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408357+00:00"
       },
       "https://cinefreak.net/killer-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218337+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218337+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408367+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408367+00:00"
       },
       "https://cinefreak.net/chiranjeevis-megaverse-2026-full-series-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218346+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218346+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408374+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408374+00:00"
       },
       "https://cinefreak.net/modern-missamma-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218356+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218356+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408391+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408391+00:00"
       },
       "https://cinefreak.net/ene-repeat-2026-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218368+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218368+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408398+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408398+00:00"
       },
       "https://cinefreak.net/sehari-2022-full-movie-download": {
-        "failure_count": 1,
-        "last_failed_at": "2026-12-25T03:40:52.218379+00:00",
-        "retry_after_epoch": 1798213252,
-        "retry_after": "2026-12-25T15:40:52.218379+00:00"
+        "failure_count": 2,
+        "last_failed_at": "2026-12-26T03:38:37.408403+00:00",
+        "retry_after_epoch": 1798342717,
+        "retry_after": "2026-12-27T03:38:37.408403+00:00"
       },
       "https://cinefreak.net/vrushakarma-2026-full-movie-download": {
         "failure_count": 1,
