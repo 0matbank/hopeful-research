@@ -4275,6 +4275,66 @@
         "last_failed_at": "2026-12-08T22:43:06.676238+00:00",
         "retry_after_epoch": 1796856186,
         "retry_after": "2026-12-09T22:43:06.676238+00:00"
+      },
+      "https://cinefreak.net/dhai-chaal-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796262+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796262+00:00"
+      },
+      "https://cinefreak.net/frisco-king-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796315+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796315+00:00"
+      },
+      "https://cinefreak.net/vishakha-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796344+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796344+00:00"
+      },
+      "https://cinefreak.net/killer-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796354+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796354+00:00"
+      },
+      "https://cinefreak.net/sengkolo-petaka-satu-suro-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796364+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796364+00:00"
+      },
+      "https://cinefreak.net/love-lottery-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796372+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796372+00:00"
+      },
+      "https://cinefreak.net/melcow-pondicherry-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796378+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796378+00:00"
+      },
+      "https://cinefreak.net/ramayana-rise-of-a-legend-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796385+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796385+00:00"
+      },
+      "https://cinefreak.net/kireedam-vilkkappetta-swapnangal-2026-full-series-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796390+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796390+00:00"
+      },
+      "https://cinefreak.net/stalin-2006-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-26T17:03:38.796396+00:00",
+        "retry_after_epoch": 1798347818,
+        "retry_after": "2026-12-27T05:03:38.796396+00:00"
       }
     },
     "English Movies": {
