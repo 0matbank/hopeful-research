@@ -891,6 +891,66 @@
         "last_failed_at": "2026-12-11T04:55:44.949111+00:00",
         "retry_after_epoch": 1797051344,
         "retry_after": "2026-12-12T04:55:44.949111+00:00"
+      },
+      "https://cinefreak.net/babli-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649449+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649449+00:00"
+      },
+      "https://cinefreak.net/aamar-pratigya-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649499+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649499+00:00"
+      },
+      "https://cinefreak.net/bishwanno-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649513+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649513+00:00"
+      },
+      "https://cinefreak.net/haiwaan-2026-bengali-dubbed-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649524+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649524+00:00"
+      },
+      "https://cinefreak.net/nayan-rahasya-2024-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649531+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649531+00:00"
+      },
+      "https://cinefreak.net/ghumpori-2025-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649538+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649538+00:00"
+      },
+      "https://cinefreak.net/the-eken-kerala-e-kurukshetra-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649545+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649545+00:00"
+      },
+      "https://cinefreak.net/aapish-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649553+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649553+00:00"
+      },
+      "https://cinefreak.net/elar-char-adhyay-2012-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649560+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649560+00:00"
+      },
+      "https://cinefreak.net/ali-2025-full-movie-download-2": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-28T03:41:07.649567+00:00",
+        "retry_after_epoch": 1798472467,
+        "retry_after": "2026-12-28T15:41:07.649567+00:00"
       }
     },
     "Tamil Movies": {
