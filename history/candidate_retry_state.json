@@ -5183,6 +5183,66 @@
         "last_failed_at": "2026-12-15T09:02:16.875711+00:00",
         "retry_after_epoch": 1797368536,
         "retry_after": "2026-12-15T21:02:16.875711+00:00"
+      },
+      "https://cinefreak.net/tusk-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677397+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677397+00:00"
+      },
+      "https://cinefreak.net/mr-nice-guy-1997-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677439+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677439+00:00"
+      },
+      "https://cinefreak.net/priest-2011-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677447+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677447+00:00"
+      },
+      "https://cinefreak.net/non-stop-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677456+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677456+00:00"
+      },
+      "https://cinefreak.net/dolphins-my-close-encounters-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677466+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677466+00:00"
+      },
+      "https://cinefreak.net/digger-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677477+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677477+00:00"
+      },
+      "https://cinefreak.net/the-hunger-games-sunrise-on-the-reaping-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677488+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677488+00:00"
+      },
+      "https://cinefreak.net/holidate-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677496+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677496+00:00"
+      },
+      "https://cinefreak.net/ebenezer-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677504+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677504+00:00"
+      },
+      "https://cinefreak.net/the-suspect-2013-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-29T19:19:04.677509+00:00",
+        "retry_after_epoch": 1798615144,
+        "retry_after": "2026-12-30T07:19:04.677509+00:00"
       }
     },
     "Hindi Movies": {
