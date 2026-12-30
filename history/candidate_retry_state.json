@@ -5243,6 +5243,66 @@
         "last_failed_at": "2026-12-29T19:19:04.677509+00:00",
         "retry_after_epoch": 1798615144,
         "retry_after": "2026-12-30T07:19:04.677509+00:00"
+      },
+      "https://cinefreak.net/scent-of-a-woman-1992-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625833+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625833+00:00"
+      },
+      "https://cinefreak.net/the-happening-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625920+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625920+00:00"
+      },
+      "https://cinefreak.net/storks-2016-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625929+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625929+00:00"
+      },
+      "https://cinefreak.net/strange-world-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625935+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625935+00:00"
+      },
+      "https://cinefreak.net/s-w-a-t-under-siege-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625940+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625940+00:00"
+      },
+      "https://cinefreak.net/mother-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625947+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625947+00:00"
+      },
+      "https://cinefreak.net/ikiru-1952-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625956+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625956+00:00"
+      },
+      "https://cinefreak.net/citizen-kane-1941-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625960+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625960+00:00"
+      },
+      "https://cinefreak.net/corpse-bride-2005-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625965+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625965+00:00"
+      },
+      "https://cinefreak.net/babylon-2022-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T03:56:53.625968+00:00",
+        "retry_after_epoch": 1798646213,
+        "retry_after": "2026-12-30T15:56:53.625968+00:00"
       }
     },
     "Hindi Movies": {
