@@ -5303,6 +5303,66 @@
         "last_failed_at": "2026-12-30T03:56:53.625968+00:00",
         "retry_after_epoch": 1798646213,
         "retry_after": "2026-12-30T15:56:53.625968+00:00"
+      },
+      "https://cinefreak.net/are-we-done-yet-2007-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009629+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009629+00:00"
+      },
+      "https://cinefreak.net/spider-man-brand-new-day-2026-hindi-english-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009680+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009680+00:00"
+      },
+      "https://cinefreak.net/the-day-of-the-jackal-1973-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009690+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009690+00:00"
+      },
+      "https://cinefreak.net/an-american-werewolf-in-paris-1997-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009864+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009864+00:00"
+      },
+      "https://cinefreak.net/surfs-up-2-wavemania-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009873+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009873+00:00"
+      },
+      "https://cinefreak.net/repentance-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009892+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009892+00:00"
+      },
+      "https://cinefreak.net/holy-father-2027-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009897+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009897+00:00"
+      },
+      "https://cinefreak.net/help-i-shrunk-my-teacher-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009902+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009902+00:00"
+      },
+      "https://cinefreak.net/mystic-river-2003-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009907+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009907+00:00"
+      },
+      "https://cinefreak.net/the-good-the-bad-and-the-ugly-1966-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-30T23:31:20.009912+00:00",
+        "retry_after_epoch": 1798716680,
+        "retry_after": "2026-12-31T11:31:20.009912+00:00"
       }
     },
     "Hindi Movies": {
