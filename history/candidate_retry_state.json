@@ -6187,6 +6187,66 @@
         "last_failed_at": "2026-12-17T03:44:07.022085+00:00",
         "retry_after_epoch": 1797522247,
         "retry_after": "2026-12-17T15:44:07.022085+00:00"
+      },
+      "https://cinefreak.net/fired-2010-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984484+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984484+00:00"
+      },
+      "https://cinefreak.net/abcd-2-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984535+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984535+00:00"
+      },
+      "https://cinefreak.net/sardaar-gabbar-singh-2016-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984549+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984549+00:00"
+      },
+      "https://cinefreak.net/bhoot-2003-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984559+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984559+00:00"
+      },
+      "https://cinefreak.net/the-boogeyman-2023-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984567+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984567+00:00"
+      },
+      "https://cinefreak.net/rakht-charitra-2-2010-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984576+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984576+00:00"
+      },
+      "https://cinefreak.net/jumbo-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984585+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984585+00:00"
+      },
+      "https://cinefreak.net/samsara-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984593+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984593+00:00"
+      },
+      "https://cinefreak.net/jaane-bhi-do-yaaro-1983-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984601+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984601+00:00"
+      },
+      "https://cinefreak.net/jaane-tu-ya-jaane-na-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T04:04:14.984608+00:00",
+        "retry_after_epoch": 1798733054,
+        "retry_after": "2026-12-31T16:04:14.984608+00:00"
       }
     }
   }
