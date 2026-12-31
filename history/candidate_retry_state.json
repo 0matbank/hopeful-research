@@ -6247,6 +6247,66 @@
         "last_failed_at": "2026-12-31T04:04:14.984608+00:00",
         "retry_after_epoch": 1798733054,
         "retry_after": "2026-12-31T16:04:14.984608+00:00"
+      },
+      "https://cinefreak.net/king-2026-hindi-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255249+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255249+00:00"
+      },
+      "https://cinefreak.net/mr-mrs-grey-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255322+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255322+00:00"
+      },
+      "https://cinefreak.net/adhure-hum-adhure-tum-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255344+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255344+00:00"
+      },
+      "https://cinefreak.net/sadak-2-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255359+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255359+00:00"
+      },
+      "https://cinefreak.net/khuda-haafiz-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255367+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255367+00:00"
+      },
+      "https://cinefreak.net/ak-vs-ak-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255376+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255376+00:00"
+      },
+      "https://cinefreak.net/traffic-2016-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255383+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255383+00:00"
+      },
+      "https://cinefreak.net/darbaan-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255390+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255390+00:00"
+      },
+      "https://cinefreak.net/ludo-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255397+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255397+00:00"
+      },
+      "https://cinefreak.net/durgamati-the-myth-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2026-12-31T19:11:09.255403+00:00",
+        "retry_after_epoch": 1798787469,
+        "retry_after": "2027-01-01T07:11:09.255403+00:00"
       }
     }
   }
