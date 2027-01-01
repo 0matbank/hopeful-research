@@ -6307,6 +6307,66 @@
         "last_failed_at": "2026-12-31T19:11:09.255403+00:00",
         "retry_after_epoch": 1798787469,
         "retry_after": "2027-01-01T07:11:09.255403+00:00"
+      },
+      "https://cinefreak.net/laxmii-2020-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168101+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168101+00:00"
+      },
+      "https://cinefreak.net/silence-can-you-hear-it-2021-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168154+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168154+00:00"
+      },
+      "https://cinefreak.net/namastey-london-2007-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168166+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168166+00:00"
+      },
+      "https://cinefreak.net/my-wifes-murder-2005-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168175+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168175+00:00"
+      },
+      "https://cinefreak.net/diljale-1996-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168184+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168184+00:00"
+      },
+      "https://cinefreak.net/sengkolo-petaka-satu-suro-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168193+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168193+00:00"
+      },
+      "https://cinefreak.net/prem-rog-1982-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168201+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168201+00:00"
+      },
+      "https://cinefreak.net/mr-x-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168208+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168208+00:00"
+      },
+      "https://cinefreak.net/heyy-babyy-2007-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168215+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168215+00:00"
+      },
+      "https://cinefreak.net/aarakshan-2011-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T04:22:02.168223+00:00",
+        "retry_after_epoch": 1798820522,
+        "retry_after": "2027-01-01T16:22:02.168223+00:00"
       }
     }
   }
