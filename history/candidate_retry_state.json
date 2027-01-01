@@ -3835,6 +3835,66 @@
         "last_failed_at": "2026-12-18T17:00:42.586210+00:00",
         "retry_after_epoch": 1797656442,
         "retry_after": "2026-12-19T05:00:42.586210+00:00"
+      },
+      "https://cinefreak.net/mayan-chapter-1-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315418+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315418+00:00"
+      },
+      "https://cinefreak.net/rudhramadevi-2015-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315473+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315473+00:00"
+      },
+      "https://cinefreak.net/alias-rukmini-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315483+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315483+00:00"
+      },
+      "https://cinefreak.net/hello-kadhal-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315491+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315491+00:00"
+      },
+      "https://cinefreak.net/paisa-yaar-n-panga-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315503+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315503+00:00"
+      },
+      "https://cinefreak.net/shadow-2013-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315510+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315510+00:00"
+      },
+      "https://cinefreak.net/bujjigaadu-2008-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315520+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315520+00:00"
+      },
+      "https://cinefreak.net/vakeel-saab-2021-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315532+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315532+00:00"
+      },
+      "https://cinefreak.net/ramam-raghavam-2025-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315538+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315538+00:00"
+      },
+      "https://cinefreak.net/prematho-mee-karthik-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-01T19:10:49.315549+00:00",
+        "retry_after_epoch": 1798873849,
+        "retry_after": "2027-01-02T07:10:49.315549+00:00"
       }
     },
     "Disney Hotstar": {
