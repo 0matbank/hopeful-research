@@ -3955,6 +3955,66 @@
         "last_failed_at": "2027-01-02T03:54:22.507580+00:00",
         "retry_after_epoch": 1798905262,
         "retry_after": "2027-01-02T15:54:22.507580+00:00"
+      },
+      "https://cinefreak.net/hello-brother-1994-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821189+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821189+00:00"
+      },
+      "https://cinefreak.net/baadshah-2013-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821240+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821240+00:00"
+      },
+      "https://cinefreak.net/jilla-2014-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821249+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821249+00:00"
+      },
+      "https://cinefreak.net/bairavaa-2017-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821256+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821256+00:00"
+      },
+      "https://cinefreak.net/ghilli-2004-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821262+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821262+00:00"
+      },
+      "https://cinefreak.net/sura-2010-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821268+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821268+00:00"
+      },
+      "https://cinefreak.net/ekkadiki-pothavu-chinnavada-2016-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821274+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821274+00:00"
+      },
+      "https://cinefreak.net/hail-mary-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821280+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821280+00:00"
+      },
+      "https://cinefreak.net/g-o-a-t-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821285+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821285+00:00"
+      },
+      "https://cinefreak.net/pluto-2026-full-movie-download": {
+        "failure_count": 1,
+        "last_failed_at": "2027-01-02T17:38:27.821290+00:00",
+        "retry_after_epoch": 1798954707,
+        "retry_after": "2027-01-03T05:38:27.821290+00:00"
       }
     },
     "Disney Hotstar": {
